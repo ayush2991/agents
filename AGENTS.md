@@ -12,3 +12,8 @@
 - Every repository should have both `AGENTS.md` and `README.md`, with no duplicated content between them.
 - `AGENTS.md`: agent-focused context needed to work in the repo (architecture, commands, conventions, gotchas).
 - `README.md`: human-focused, short, and easy to scan (what the project is and quick-start essentials—avoid duplicating `AGENTS.md` details).
+
+## Design systems & styling
+- Build UI against centralized design tokens from the start rather than doing a standardization pass later.
+- Keep a single typed theme/token module (colors, spacing, layout, named typography roles + weights, radii, borders, sizes, opacity, motion) as the source of truth—don't create a separate `DESIGN_SYSTEM.md`, and point the repo's `AGENTS.md` to it.
+- Avoid hardcoded colors, inline font/size/tracking overrides, static spacing/radius arithmetic, and eyeballed size drift in components or screens; snap near-duplicates to the scale.
