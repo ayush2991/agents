@@ -34,7 +34,7 @@ Handle whichever input format the user provides:
    - `tags`: Check **every** ingredient against the valid filter buttons in `index.html`:
      - `gluten-free` — exclude if wheat, semolina/semiya/vermicelli, regular pasta, regular soy sauce, flour, etc. are present.
      - `dairy-free` — exclude if milk, ghee, butter, cream, yogurt, paneer, cheese, whey, etc. are present.
-     - `caffeine-free` — exclude if tea, chai, coffee, matcha, cocoa, chocolate, etc. are present.
+     - `caffeine-free` — **only** apply to recipes in **The Café: Sips & Sweets** collection (`category`: `beverage` or `dessert`), and exclude if tea, chai, coffee, matcha, cocoa, chocolate, etc. are present.
 3. Only pause to ask the user when the dish itself or a critical ingredient/step is genuinely ambiguous. Otherwise proceed and list all inferred defaults and assumptions in the final summary.
 
 ### 3. Write Concise, House-Style Recipe Data
